@@ -10,7 +10,7 @@ export const Links = [
     title: "Servicio Técnico de Celulares",
     label: "Android y iPhone",
     background: "cyan-900",
-    url: "https://wa.me/5493517351703",
+    url: "https://wa.me/5493513164392",
   },
   {
     title: "Todo para el Técnico",
@@ -37,7 +37,7 @@ export const Redes = [
     {
         key: "whatsapp",
         img: <FaWhatsapp />,
-        url: "https://wa.me/+5493517351703",
+        url: "https://wa.me/+5493513164392",
     },
     {
         key: "instagram",
